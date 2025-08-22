@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temerature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="heading">Temperature Converter</h1>
+        <div class="converter">
+            <label for="celcius">Celcius:</label>
+            <input onchange="computeTemp(event)"  type="number" id="celcius" name="celcius" placeholder="enter temperature in Celcius">
+        </div>
+        <div class="converter">
+            <label for="fahrenheit">fahrenheit:</label>
+            <input onchange="computeTemp(event)"  type="number" id="fahrenheit" name="fahrenheit" placeholder="enter temperature in fahrenheit">
+        </div>
+        <div class="converter">
+            <label for="Kelvin">Kelvin:</label>
+            <input onchange="computeTemp(event)" type="text" id="Kelvin"  name="kelvin" placeholder="enter temperature in Kelvin">
+        </div>
+
+       
+    </div>
+
+
+
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
